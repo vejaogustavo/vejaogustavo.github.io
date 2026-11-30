@@ -427,6 +427,10 @@ html.v-open{overflow:hidden}
 /* passos */
 .k-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin:0;padding:0;list-style:none}
 @media (max-width:860px){.k-steps{grid-template-columns:1fr}}
+.k-steps--4{grid-template-columns:repeat(4,1fr)}
+.k .grid+.lead{margin-top:1.8rem}
+@media (max-width:980px){.k-steps--4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.k-steps--4{grid-template-columns:1fr}}
 .k-steps li{border-top:4px solid var(--uru);padding-top:1rem}
 .k-steps .n{font-family:var(--head);font-size:4.2rem;line-height:.9;color:var(--uru);display:block}
 .k-steps h3{margin:.3rem 0 .4rem}

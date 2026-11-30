@@ -1,25 +1,35 @@
-Atualização do site: página Projeto Kauê, no menu, no rodapé e em destaque na página inicial (25/11/2026, v17)
+Atualização do site: texto do Kauê na página inicial e na página Projeto Kauê (29/11/2026, v18)
 
-Esta atualização mexe em 18 arquivos. Suba no repositório vejaogustavo.github.io mantendo as pastas:
+Esta atualização mexe em 3 arquivos. Suba no repositório vejaogustavo.github.io mantendo as pastas:
 
-NOVOS
-  projeto-kaue.html                      (a página do Projeto Kauê)
-  assets/img/kaue-simbolo.png
-  assets/img/kaue-logo-jenipapo.png
-  assets/img/kaue-logo-urucum.png
+SUBSTITUEM os atuais
+  index.html                  (só a faixa escura do Kauê, depois dos e-books gratuitos)
+  projeto-kaue.html           (página Projeto Kauê reescrita)
+  assets/css/style.css        (acrescenta os passos em 4 colunas e o espaço antes do botão do tutorial)
 
-SUBSTITUEM os atuais (o item "Projeto Kauê" entrou no menu e no rodapé de todas as páginas)
-  index.html                             (também ganhou o destaque do Kauê, depois de "Materiais gratuitos")
-  sobre.html, materiais.html, contato.html, fotografia.html, minha-historia.html, cartas.html,
-  trecho-do-livro.html, privacidade.html, cookies.html, termos-materiais.html, 404.html
-  assets/css/style.css                   (cores e blocos do Kauê; o menu do celular passou a valer até 1000 px de largura)
-  sitemap.xml                            (agora com 12 endereços)
+Menu, rodapé, sitemap, logos e as outras páginas não mudaram.
+
+O QUE MUDOU
+  Página inicial: o texto da faixa agora diz "App gratuito para montar provas e aulas, imprimir versões, corrigir pelo código e organizar a agenda, com ou sem inteligência artificial."
+  Projeto Kauê:
+  - Abertura: provas, aulas, correção e agenda, com ou sem IA.
+  - "O que o Kauê faz": de 4 para 8 cartões (monta a prova, versões contra cola, versão adaptada, imprime, corrige pelo código, planilha da turma, aulas, agenda e diário).
+  - "Como funciona": de 3 para 4 passos (monte, cole e confira, imprima, corrija).
+  - Nova seção "Com ou sem inteligência artificial" (assistentes de provas e de aulas, formulário do app, modelo para o editor de texto) e o botão "Ver o tutorial completo".
+  - "Por que eu criei o Kauê": uma frase a mais, sobre a aula e a agenda.
+  - Nova seção "Uma ferramenta de apoio" (responsabilidade de quem usa, sem cadastro nem senha, dados no aparelho, link para os Termos de uso e privacidade).
+  - "O que vem pela frente": agora as ideias em estudo do site do Kauê (banco de questões, relatórios por questão, recursos para escolas e cópia de segurança na nuvem).
+
+DE ONDE VEIO O CONTEÚDO
+  Li kaueavalia.github.io, o tutorial e o rodapé do Kauê (versão 1.10.1) em 29/11/2026. Se você mudar o app ou o site do Kauê de novo, me avise para eu atualizar.
+
+ANTES DE PUBLICAR, CONFIRA
+  1. Os cartões e os passos descrevem o que está no tutorial de hoje. Se alguma função mudou, me diga qual.
+  2. Os dois links novos abrem: https://kaueavalia.github.io/tutorial.html e https://kaueavalia.github.io/termos.html
+  3. Frases minhas, fora dos seus textos: "Da prova à nota, da aula ao diário"; "A IA ajuda, mas é opcional"; "Com ou sem inteligência artificial"; "Uma ferramenta de apoio"; "Com o tempo, o Kauê passou a cobrir também a aula e a agenda do professor"; "Ideias em estudo".
+  4. Não citei nomes de IA (o site do Kauê cita três). Se quiser os nomes também aqui, me avise.
 
 Depois de publicar (leva 1 a 2 minutos), confira no computador e no celular:
-  1. O menu mostra "Projeto Kauê" entre "Livro e materiais" e "Contato".
-  2. A página inicial mostra a faixa escura do Kauê depois dos e-books gratuitos.
-  3. Na página do Kauê, os botões abrem o site do Kauê, o Instagram @kaueavalia e o e-mail kaueavalia@gmail.com.
-  4. https://vejaogustavo.github.io/sitemap.xml abre e lista 12 endereços. Depois reenvie o sitemap no Search Console.
-
-Obs.: a frase do seu Sobre do Kauê (o filho e o "filho do próximo") ainda não está na página.
-Me envie o texto exato que eu incluo e gero uma nova versão só com esse arquivo.
+  1. A faixa do Kauê na página inicial mostra o texto novo e os dois botões.
+  2. Na página Projeto Kauê, os 8 cartões e os 4 passos aparecem sem corte.
+  3. Os botões "Ver o tutorial completo", "Escrever para o Kauê", "@kaueavalia" e "Abrir o site do Kauê" abrem o destino certo.
