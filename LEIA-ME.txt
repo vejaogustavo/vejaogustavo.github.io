@@ -1,35 +1,27 @@
-Atualização do site: texto do Kauê na página inicial e na página Projeto Kauê (29/11/2026, v18)
+Atualização do site: página de autor do Clube de Autores + texto do Kauê (06/12/2026, v19)
 
-Esta atualização mexe em 3 arquivos. Suba no repositório vejaogustavo.github.io mantendo as pastas:
+ATENÇÃO: este pacote já inclui tudo da v18 (texto do Kauê). Se você ainda não publicou a v18, publique só este. Se já publicou, pode subir por cima, sem problema.
+
+Esta atualização mexe em 4 arquivos. Suba no repositório vejaogustavo.github.io mantendo as pastas:
 
 SUBSTITUEM os atuais
-  index.html                  (só a faixa escura do Kauê, depois dos e-books gratuitos)
-  projeto-kaue.html           (página Projeto Kauê reescrita)
-  assets/css/style.css        (acrescenta os passos em 4 colunas e o espaço antes do botão do tutorial)
+  materiais.html              (NOVO na v19: link para a sua página de autor, em "Livro e materiais")
+  index.html                  (v18: faixa do Kauê; v19: a página de autor entra nos dados ocultos que ajudam o Google a ligar o site às suas páginas)
+  projeto-kaue.html           (v18: página Projeto Kauê reescrita)
+  assets/css/style.css        (v18: passos em 4 colunas e espaço antes do botão do tutorial)
 
-Menu, rodapé, sitemap, logos e as outras páginas não mudaram.
-
-O QUE MUDOU
-  Página inicial: o texto da faixa agora diz "App gratuito para montar provas e aulas, imprimir versões, corrigir pelo código e organizar a agenda, com ou sem inteligência artificial."
-  Projeto Kauê:
-  - Abertura: provas, aulas, correção e agenda, com ou sem IA.
-  - "O que o Kauê faz": de 4 para 8 cartões (monta a prova, versões contra cola, versão adaptada, imprime, corrige pelo código, planilha da turma, aulas, agenda e diário).
-  - "Como funciona": de 3 para 4 passos (monte, cole e confira, imprima, corrija).
-  - Nova seção "Com ou sem inteligência artificial" (assistentes de provas e de aulas, formulário do app, modelo para o editor de texto) e o botão "Ver o tutorial completo".
-  - "Por que eu criei o Kauê": uma frase a mais, sobre a aula e a agenda.
-  - Nova seção "Uma ferramenta de apoio" (responsabilidade de quem usa, sem cadastro nem senha, dados no aparelho, link para os Termos de uso e privacidade).
-  - "O que vem pela frente": agora as ideias em estudo do site do Kauê (banco de questões, relatórios por questão, recursos para escolas e cópia de segurança na nuvem).
-
-DE ONDE VEIO O CONTEÚDO
-  Li kaueavalia.github.io, o tutorial e o rodapé do Kauê (versão 1.10.1) em 29/11/2026. Se você mudar o app ou o site do Kauê de novo, me avise para eu atualizar.
+O QUE MUDOU NA v19
+  1. Em "Livro e materiais", logo abaixo de "Onde comprar", entrou a linha: "Veja a minha página de autor no Clube de Autores (comentários de leitores e matérias sobre o livro)".
+     Link: https://clubedeautores.com.br/livros/autores/luiz-gustavo-de-oliveira-azevedo-valentino
+  2. Na página inicial, o endereço da sua página de autor entrou na lista de perfis do seu nome (dados estruturados, invisíveis). Ela ajuda o Google a entender que o site e a página do Clube de Autores são da mesma pessoa.
+  Não mudei botões, menu, rodapé nem a página Sobre.
 
 ANTES DE PUBLICAR, CONFIRA
-  1. Os cartões e os passos descrevem o que está no tutorial de hoje. Se alguma função mudou, me diga qual.
-  2. Os dois links novos abrem: https://kaueavalia.github.io/tutorial.html e https://kaueavalia.github.io/termos.html
-  3. Frases minhas, fora dos seus textos: "Da prova à nota, da aula ao diário"; "A IA ajuda, mas é opcional"; "Com ou sem inteligência artificial"; "Uma ferramenta de apoio"; "Com o tempo, o Kauê passou a cobrir também a aula e a agenda do professor"; "Ideias em estudo".
-  4. Não citei nomes de IA (o site do Kauê cita três). Se quiser os nomes também aqui, me avise.
+  1. O link da página de autor abre.
+  2. A frase entre parênteses ("comentários de leitores e matérias sobre o livro") descreve o que a página mostra hoje. Se você tirar os comentários ou as matérias de lá, me avise.
+  3. Frases minhas, fora dos seus textos: "Veja a minha página de autor no Clube de Autores" e a explicação entre parênteses.
+  4. Os dois links novos do Kauê (v18) abrem: https://kaueavalia.github.io/tutorial.html e https://kaueavalia.github.io/termos.html
 
 Depois de publicar (leva 1 a 2 minutos), confira no computador e no celular:
-  1. A faixa do Kauê na página inicial mostra o texto novo e os dois botões.
-  2. Na página Projeto Kauê, os 8 cartões e os 4 passos aparecem sem corte.
-  3. Os botões "Ver o tutorial completo", "Escrever para o Kauê", "@kaueavalia" e "Abrir o site do Kauê" abrem o destino certo.
+  1. Em Livro e materiais, a linha nova aparece abaixo de "Leia a matéria de lançamento".
+  2. A faixa do Kauê na página inicial e a página Projeto Kauê estão com o texto novo.
