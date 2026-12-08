@@ -37,7 +37,7 @@ a:hover{background:var(--orange);text-decoration-color:var(--black)}
 /* Cabeçalho */
 .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:3px solid var(--black)}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:5rem}
-.brand{display:flex;align-items:center;text-decoration:none}
+.brand{display:flex;align-items:center;text-decoration:none;flex-shrink:0}
 .brand:hover{background:none}
 .brand img{height:3.7rem;width:auto;display:block}
 .nav-toggle{display:none;font:inherit;font-weight:600;background:var(--black);color:var(--white);border:0;border-radius:999px;padding:.55rem 1.1rem;cursor:pointer}
@@ -49,7 +49,7 @@ a:hover{background:var(--orange);text-decoration-color:var(--black)}
 .main-nav .nav-yt a:hover{background:var(--orange);color:var(--black)}
 .main-nav .nav-yt svg{width:1.1em;height:1.1em;fill:currentColor}
 @media (max-width:480px){.brand img{height:3rem}}
-@media (max-width:1000px){
+@media (max-width:1120px){
   .js .nav-toggle{display:inline-block}
   .js .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:3px solid var(--black);padding:.8rem 1.25rem 1.2rem}
   .js .main-nav.is-open{display:block}

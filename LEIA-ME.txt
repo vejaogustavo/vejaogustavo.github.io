@@ -23,7 +23,8 @@ O QUE É A PÁGINA
 O QUE MUDOU NAS OUTRAS PÁGINAS
   1. Menu: entrou "Projeto Diz!" depois de "Projeto Kauê".
   2. Rodapé: entrou "Projeto Diz!" na lista "Navegue".
-  3. Página inicial: um bloco do Diz! (branco, com o logotipo) logo depois do bloco do Kauê. Se não quiser esse bloco, me avise que eu tiro.
+  3. Cabeçalho: com o sétimo item, o menu espremia o seu logotipo entre 1001 e ~1100 px de largura. Corrigi: o logotipo não encolhe mais e o menu vira botão "Menu" já a partir de 1120 px (antes, 1000 px). Fica tudo em assets/css/style.css.
+  4. Página inicial: um bloco do Diz! (branco, com o logotipo) logo depois do bloco do Kauê. Se não quiser esse bloco, me avise que eu tiro.
 
 ANTES DE PUBLICAR, CONFIRA
   1. Os links abrem: https://dizappbr.github.io/app/ · /como-funciona.html · /sobre.html · /termos.html · os três modelos (Excel, Word e texto para a IA, em /app/modelos/).
