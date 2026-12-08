@@ -1,27 +1,38 @@
-Atualização do site: página de autor do Clube de Autores + texto do Kauê (06/12/2026, v19)
+Atualização do site: nova página "Projeto Diz!" (08/12/2026, v20)
 
-ATENÇÃO: este pacote já inclui tudo da v18 (texto do Kauê). Se você ainda não publicou a v18, publique só este. Se já publicou, pode subir por cima, sem problema.
+ATENÇÃO: este pacote já inclui tudo da v19 (que você já publicou). Suba por cima, mantendo as pastas.
 
-Esta atualização mexe em 4 arquivos. Suba no repositório vejaogustavo.github.io mantendo as pastas:
+Como o menu e o rodapé ganharam um item novo, TODAS as páginas atuais mudam (13 arquivos .html), e entra mais uma, a do Diz!. Substitua todas.
 
 SUBSTITUEM os atuais
-  materiais.html              (NOVO na v19: link para a sua página de autor, em "Livro e materiais")
-  index.html                  (v18: faixa do Kauê; v19: a página de autor entra nos dados ocultos que ajudam o Google a ligar o site às suas páginas)
-  projeto-kaue.html           (v18: página Projeto Kauê reescrita)
-  assets/css/style.css        (v18: passos em 4 colunas e espaço antes do botão do tutorial)
+  index.html, sobre.html, minha-historia.html, materiais.html, projeto-kaue.html, fotografia.html,
+  cartas.html, trecho-do-livro.html, contato.html, privacidade.html, cookies.html,
+  termos-materiais.html, 404.html     (só mudam o menu e o rodapé; a página inicial também ganha o bloco do Diz!)
+  sitemap.xml                         (inclui a nova página)
+  assets/css/style.css                (estilos novos, só da página do Diz!; nada do resto muda)
 
-O QUE MUDOU NA v19
-  1. Em "Livro e materiais", logo abaixo de "Onde comprar", entrou a linha: "Veja a minha página de autor no Clube de Autores (comentários de leitores e matérias sobre o livro)".
-     Link: https://clubedeautores.com.br/livros/autores/luiz-gustavo-de-oliveira-azevedo-valentino
-  2. Na página inicial, o endereço da sua página de autor entrou na lista de perfis do seu nome (dados estruturados, invisíveis). Ela ajuda o Google a entender que o site e a página do Clube de Autores são da mesma pessoa.
-  Não mudei botões, menu, rodapé nem a página Sobre.
+NOVOS
+  projeto-diz.html                    (a página do Diz!)
+  assets/img/diz-logo-negativo.svg    (logotipo do Diz!, em vetor)
+
+O QUE É A PÁGINA
+  Fundo branco, cinza claro e grafite, com preto no fechamento; o laranja só aparece em detalhes (quadradinhos do logotipo, sublinhados e o destaque "sem sinal"). Botões de canto quase reto, para combinar com os quadrados do logotipo.
+  Seções: abertura com o logotipo · "Feito para a rua, não para o escritório" · recursos (8) · quatro passos · para quem · modelos para montar no computador · o que vale saber (gratuito, onde funciona, dados no aparelho, ferramenta de apoio e pesquisa eleitoral) · "Comece agora. É grátis."
+  Os textos vêm do site do Diz! (dizappbr.github.io), em primeira pessoa, no tom da página do Kauê.
+
+O QUE MUDOU NAS OUTRAS PÁGINAS
+  1. Menu: entrou "Projeto Diz!" depois de "Projeto Kauê".
+  2. Rodapé: entrou "Projeto Diz!" na lista "Navegue".
+  3. Página inicial: um bloco do Diz! (branco, com o logotipo) logo depois do bloco do Kauê. Se não quiser esse bloco, me avise que eu tiro.
 
 ANTES DE PUBLICAR, CONFIRA
-  1. O link da página de autor abre.
-  2. A frase entre parênteses ("comentários de leitores e matérias sobre o livro") descreve o que a página mostra hoje. Se você tirar os comentários ou as matérias de lá, me avise.
-  3. Frases minhas, fora dos seus textos: "Veja a minha página de autor no Clube de Autores" e a explicação entre parênteses.
-  4. Os dois links novos do Kauê (v18) abrem: https://kaueavalia.github.io/tutorial.html e https://kaueavalia.github.io/termos.html
+  1. Os links abrem: https://dizappbr.github.io/app/ · /como-funciona.html · /sobre.html · /termos.html · os três modelos (Excel, Word e texto para a IA, em /app/modelos/).
+  2. Frases minhas, fora dos seus textos: "Um projeto pessoal meu, pensado a partir da pesquisa de rua", "É um projeto pessoal, como o Kauê: eu penso, desenho, testo e ajusto cada parte", "Do questionário à planilha, tudo no celular" e "Para pedir o questionário a uma IA, já no formato que o Diz! lê".
+  3. Frases em primeira pessoa tiradas da página "Sobre" do Diz!: "Trabalho com comunicação desde 2002 e faço pesquisa de opinião de rua" e "Os aplicativos que eu conhecia exigiam internet, cadastro ou assinatura".
+  4. O aviso "Feito e testado para Android, no Chrome; no iPhone pode funcionar pelo Safari, mas ainda não foi testado" continua verdadeiro. Se testar no iPhone, me avise para atualizar.
+  5. Tirei os nomes das ferramentas de IA (a página do Diz! cita três); aqui aparece só "IA".
 
 Depois de publicar (leva 1 a 2 minutos), confira no computador e no celular:
-  1. Em Livro e materiais, a linha nova aparece abaixo de "Leia a matéria de lançamento".
-  2. A faixa do Kauê na página inicial e a página Projeto Kauê estão com o texto novo.
+  1. O menu mostra "Projeto Diz!" e a página abre.
+  2. Na página inicial, o bloco do Diz! aparece depois do Kauê, com o logotipo à direita.
+  3. Os botões "Abrir o Diz!" abrem o app em nova aba.
