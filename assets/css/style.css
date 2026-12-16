@@ -535,3 +535,15 @@ html.v-open{overflow:hidden}
 .d-cta p{max-width:38rem;margin-inline:auto}
 .d-cta .fine{margin-top:1.6rem;font-size:1rem;color:#D6D6D6}
 .d-cta .fine a{text-decoration-color:var(--dz-or)}
+
+/* Coluna Meu Palavreado! na home: preto e branco, sem azul */
+.mp-home{background:#fff;color:#141414}
+.mp-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.mp-home h2{margin-bottom:.1em}
+.mp-sub{font-family:"League Gothic",sans-serif;text-transform:uppercase;letter-spacing:.04em;font-size:1.4rem;margin:0 0 .8em;color:#141414}
+.mp-btn{background:#141414;color:#fff;border-color:#141414}
+.mp-btn:hover{background:#fff;color:#141414}
+.mp-art{background:#F6F2EA;border-radius:18px;padding:clamp(1.5rem,4vw,2.4rem);display:flex;flex-direction:column;gap:1.2rem;align-items:center}
+.mp-art img:first-child{width:100%;height:auto}
+.mp-photo{width:min(200px,50%);height:auto;border-radius:50%}
+@media (max-width:760px){.mp-wrap{grid-template-columns:1fr}}
