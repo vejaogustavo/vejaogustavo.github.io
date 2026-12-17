@@ -590,3 +590,36 @@ html.v-open{overflow:hidden}
 #livro.band .book{align-items:start}
 #livro.band .book-cover{max-width:25rem}
 @media (max-width:860px){#livro.band .book-cover{max-width:19rem}}
+/* Revisão 2: capas dos materiais, Onde comprar sob o livro, bastidores */
+.ebook--stack{width:min(100%,19rem);justify-self:center;padding:1.1rem}
+.ebook--stack>img{width:100%}
+.ebook--stack>div{width:100%}
+.grid--2{align-items:start}
+.stores-col{margin-top:1.4rem;text-align:center}
+.stores-col h2{font-size:1.6rem;margin-bottom:.7rem}
+.stores-col .actions{justify-content:center;flex-wrap:nowrap;gap:.45rem}
+.stores-col .btn{padding:.5rem .8rem;font-size:.82rem;white-space:nowrap}
+.book > div:first-child{align-self:start}
+#livro.band .book{align-items:start}
+#livro.band .book-cover{max-width:19rem}
+@media (max-width:860px){.stores-col .actions{flex-wrap:wrap}}
+.grid--stack{grid-template-columns:repeat(2,minmax(0,20rem));justify-content:space-between;align-items:stretch;gap:2rem}
+.grid--stack .ebook--stack{width:100%;justify-self:stretch}
+@media (max-width:700px){.grid--stack{grid-template-columns:minmax(0,1fr)}}
+.grid--stack{grid-template-columns:repeat(2,minmax(0,1fr));justify-content:stretch;gap:2rem}
+.grid--stack .ebook--stack{width:100%;max-width:none;justify-self:stretch;padding:1.3rem}
+.grid--stack .ebook--stack>img{width:min(100%,24rem);margin-inline:auto}
+.grid--stack .ebook--stack>div{width:min(100%,24rem);margin-inline:auto}
+@media (max-width:700px){.grid--stack .ebook--stack>img,.grid--stack .ebook--stack>div{width:100%}}
+/* Revisão 3 */
+.gz-logo{width:min(100%,26rem);margin:0 0 1.4rem}
+.livro-title{margin-bottom:.2em}
+.livro-sub{margin-bottom:2.2rem}
+.ebook--stack{text-align:left}
+.ebook--stack .actions{justify-content:flex-start}
+.ebook--stack .meta{text-align:left}
+
+.livro-title{font-size:clamp(2.6rem,5.2vw,4.2rem);line-height:1.05;margin-bottom:.25em}
+.livro-sub{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.45;max-width:none;margin-bottom:2.6rem}
+
+.livro-title{font-size:clamp(2.6rem,8.6vw,7rem);line-height:1;letter-spacing:.005em}
