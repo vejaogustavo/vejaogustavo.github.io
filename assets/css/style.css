@@ -49,7 +49,7 @@ a:hover{background:var(--orange);text-decoration-color:var(--black)}
 .main-nav .nav-yt a:hover{background:var(--orange);color:var(--black)}
 .main-nav .nav-yt svg{width:1.1em;height:1.1em;fill:currentColor}
 @media (max-width:480px){.brand img{height:3rem}}
-@media (max-width:1120px){
+@media (max-width:1000px){
   .js .nav-toggle{display:inline-block}
   .js .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:3px solid var(--black);padding:.8rem 1.25rem 1.2rem}
   .js .main-nav.is-open{display:block}
@@ -489,7 +489,7 @@ html.v-open{overflow:hidden}
 .d-hero .wrap,.d-home .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
 .d-hero h1{margin-bottom:.35em}
 .d-home h2{margin-bottom:.35em}
-.d-tile{background:var(--dz-graf);border-radius:18px;padding:clamp(2rem,6vw,3.4rem);display:flex;align-items:center;justify-content:center}
+.d-tile{background:#0B0B0B;border-radius:18px;padding:clamp(2rem,6vw,3.4rem);display:flex;align-items:center;justify-content:center}
 .d-tile img{display:block;width:100%;height:auto}
 .d-hero .d-tile{width:min(100%,27rem);justify-self:center}
 .d-home .d-tile{width:min(100%,23rem);justify-self:center}
@@ -547,3 +547,21 @@ html.v-open{overflow:hidden}
 .mp-art img:first-child{width:100%;height:auto}
 .mp-photo{width:min(200px,50%);height:auto;border-radius:50%}
 @media (max-width:760px){.mp-wrap{grid-template-columns:1fr}}
+
+.ag-steps{list-style:none;padding:0;margin:0}
+.ag-steps li{display:flex;gap:1.1rem;align-items:flex-start;margin:0 0 1.6rem}
+.ag-n{font-family:"League Gothic",sans-serif;font-size:2.2rem;line-height:1;color:var(--or,#F07E01);min-width:2.2rem}
+.ag-steps h3{margin:0 0 .3rem}
+
+.gz-tl{list-style:none;padding:0;margin:0}
+.gz-tl li{display:grid;grid-template-columns:4.2rem 1fr;gap:.8rem;margin:0 0 1.1rem;align-items:baseline}
+.gz-tl strong{font-family:"League Gothic",sans-serif;font-size:1.6rem;color:var(--or,#F07E01);font-weight:400}
+.ag-big{display:block;font-family:"League Gothic",sans-serif;font-size:2.6rem;line-height:1;color:var(--or,#F07E01);margin-bottom:.5rem}
+
+.mp-photo{border:8px solid #0B0B0B}
+.gz-stack{display:grid;gap:1rem;align-content:start}
+
+.page-head .eyebrow{display:inline-block;margin:0 0 1.1rem;line-height:1.35}
+.page-head h1{margin-top:.2rem}
+
+@media (min-width:641px) and (max-width:1100px){section[aria-labelledby="gratis"] .grid--3{grid-template-columns:1fr 1fr}section[aria-labelledby="gratis"] .grid--3>:last-child{grid-column:1/-1}}
