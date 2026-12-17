@@ -623,3 +623,20 @@ html.v-open{overflow:hidden}
 .livro-sub{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.45;max-width:none;margin-bottom:2.6rem}
 
 .livro-title{font-size:clamp(2.6rem,8.6vw,7rem);line-height:1;letter-spacing:.005em}
+
+/* rodada: títulos em uma linha (desktop) */
+@media (min-width:701px){
+  .livro-title{white-space:nowrap;font-size:clamp(2.2rem,8.6vw,7rem)}
+  .foto-top h1{white-space:nowrap}
+}
+/* manuais: capa à esquerda, texto à direita */
+.manual-wrap{max-width:none}
+.manual-wrap .ebook--stack{width:100%;max-width:none;justify-self:stretch;display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);gap:2.4rem;align-items:center;padding:1.6rem;text-align:left}
+.manual-wrap .ebook--stack>img{width:100%;margin:0}
+.manual-wrap .ebook--stack>div{width:100%}
+@media (max-width:700px){.manual-wrap .ebook--stack{grid-template-columns:1fr}.manual-wrap .ebook--stack>img{width:min(100%,16rem)}}
+/* coleções: botões lado a lado no desktop */
+@media (min-width:701px){
+  .foto-index{flex-wrap:nowrap;gap:.5rem}
+  .foto-index .chip{white-space:nowrap;padding:.5rem .75rem;font-size:.8rem}
+}
