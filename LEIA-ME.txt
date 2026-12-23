@@ -3,13 +3,14 @@ Página Comece aqui + coleção Santo Aleixo, onde o verde é sagrado
 
 O que tem aqui
 - comece-aqui.html: página nova, para o link da bio (vejaogustavo.github.io/comece-aqui.html).
-- fotografia.html: a página Fotografia com a coleção Santo Aleixo, onde o verde é sagrado (2010) no alto, antes de São Paulo em Camadas. Ela também ganhou o botão da coleção na lista do topo e entrou na descrição da página. As outras três coleções não mudaram.
+- fotografia.html: a página Fotografia com a coleção Santo Aleixo, onde o verde é sagrado (2010) no alto, antes de São Paulo em Camadas, com as fotos alternando horizontal e vertical como no Rio de Gente (começa pela placa). Ela também ganhou o botão da coleção na lista do topo e entrou na descrição da página. As outras três coleções não mudaram.
 - sitemap.xml: o mapa do site, agora com a página Comece aqui.
+- assets/js/leitor.js: a leitura em voz alta agora diz o título de cada foto antes da descrição, em todas as coleções. Nas outras páginas do site, a leitura continua igual (conferido página por página).
 - assets/fotos/: as 16 imagens novas da coleção (santo-aleixo-01 a 08, cada uma em tamanho grande e em miniatura com final -t). As fotos saem sem os dados internos da câmera.
 
 Como subir (tudo de uma vez)
 1. No GitHub, abra o repositório vejaogustavo.github.io e clique em "Add file" > "Upload files".
-2. Arraste para a página tudo o que está dentro desta pasta: os três arquivos .html e .xml e a pasta assets. O GitHub mantém a pasta assets/fotos no lugar certo e substitui o fotografia.html e o sitemap.xml antigos.
+2. Arraste para a página tudo o que está dentro desta pasta: os três arquivos .html e .xml e a pasta assets. O GitHub mantém as pastas assets/fotos e assets/js no lugar certo e substitui o fotografia.html, o sitemap.xml e o leitor.js antigos.
 3. Clique em "Commit changes". Em alguns minutos o site atualiza.
 
 Depois de subir
