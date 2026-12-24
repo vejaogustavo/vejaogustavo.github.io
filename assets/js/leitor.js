@@ -147,6 +147,15 @@
   }
 
   /* ---------- leitura da página inteira ---------- */
+  // Há algum bloco de texto visível dentro do elemento? (legendas ocultas, que só abrem na foto ampliada, não contam)
+  function temFilhoVisivel(el, blocos) {
+    var filhos = el.querySelectorAll(blocos);
+    for (var i = 0; i < filhos.length; i++) {
+      if (!filhos[i].closest('[hidden], [aria-hidden="true"]') && filhos[i].getClientRects().length) return true;
+    }
+    return false;
+  }
+
   function elementosDaPagina() {
     var raiz = document.querySelector('main') || document.getElementById('conteudo') || document.body;
     var blocos = 'h1, h2, h3, h4, h5, h6, p, li, figcaption, summary, blockquote, dt, dd';
@@ -162,7 +171,7 @@
         if (el.matches('a[href^="#"]') && /pular/i.test(el.textContent)) return;
         lista.push(el); return;
       }
-      if (el.querySelector('h1, h2, h3, h4, h5, h6, p, li, figcaption, summary, blockquote, dt, dd')) return; // lê os filhos
+      if (temFilhoVisivel(el, blocos)) return; // lê os filhos (os ocultos, como as legendas da galeria, não contam)
       lista.push(el);
     });
     return lista;
